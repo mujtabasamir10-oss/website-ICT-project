@@ -46,3 +46,38 @@ function showCart() {
         document.getElementById("total").innerHTML = "TOTAL: Rs. " + total;
     }
 }
+function clearCart() {
+    localStorage.removeItem("mmCart");
+    cart = [];
+    showCart();
+    updateCartCount();
+}
+
+
+var orderForm = document.getElementById("order-form");
+
+if (orderForm) {
+    orderForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        if (cart.length === 0) {
+            document.getElementById("order-message").innerHTML =
+                "Your cart is empty. Please add a product first.";
+        } else {
+            var customer = document.getElementById("customer-name").value;
+
+            document.getElementById("order-message").innerHTML =
+                "Thank you, " + customer + "! Your order has been placed.";
+
+            localStorage.removeItem("mmCart");
+            cart = [];
+            showCart();
+            updateCartCount();
+            orderForm.reset();
+        }
+    });
+}
+
+
+updateCartCount();
+showCart();
