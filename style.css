@@ -60,3 +60,140 @@ nav a {
 nav a:hover {
     color: #d6b77a;
 }
+.hero {
+    min-height: 410px;
+    display: flex;
+    align-items: center;
+    padding: 45px 10%;
+    background: linear-gradient(110deg, #171717, #514533, #171717);
+}
+
+.hero h2 {
+    font-size: 55px;
+    line-height: 1.05;
+    margin: 15px 0;
+}
+
+.hero p {
+    color: #d0cbc2;
+    font-size: 14px;
+}
+
+.gold-text {
+    color: #d6b77a !important;
+    letter-spacing: 2px;
+    font-size: 11px !important;
+}
+
+.gold-button, button {
+    display: inline-block;
+    background: #c5a46d;
+    color: #111;
+    border: 1px solid #c5a46d;
+    padding: 13px 20px;
+    margin-top: 12px;
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 1px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.gold-button:hover, button:hover {
+    background: #e0c38e;
+}
+
+main {
+    max-width: 1150px;
+    margin: auto;
+    padding: 35px 20px 55px;
+}
+
+.section-title {
+    text-align: center;
+    margin: 20px 0 30px;
+}
+
+.section-title h2 {
+    font-size: 28px;
+    letter-spacing: 2px;
+    margin: 10px 0;
+}
+
+.section-title p:last-child {
+    color: #bbb;
+    font-size: 13px;
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.product {
+    width: 245px;
+    padding: 10px 10px 16px;
+    margin-bottom: 20px;
+    background: #1c1c1c;
+    border: 1px solid #333;
+}
+
+.product-image img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.jeans { background: linear-gradient(135deg, #202a32, #68747a); }
+.shirt { background: linear-gradient(135deg, #3c3934, #938574); }
+.hoodie { background: linear-gradient(135deg, #171717, #6b6258); }
+.sweat { background: linear-gradient(135deg, #494239, #9a8d7a); }
+.tee { background: linear-gradient(135deg, #55504a, #b0a18e); }
+.grey-jeans { background: linear-gradient(135deg, #45494d, #92999c); }
+
+.tag {
+    color: #d6b77a;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    margin: 14px 0 5px;
+}
+
+.product h3 {
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.price {
+    color: #d6b77a;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.product button {
+    width: 100%;
+}
+
+.bottom-banner {
+    text-align: center;
+    padding: 45px 15px;
+    background: #24211c;
+    border-top: 1px solid #4a4030;
+}
+
+.bottom-banner h2 {
+    letter-spacing: 2px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px 10px;
+    background: #080808;
+}
+
+footer h2 {
+    color: #d6b77a;
+    letter-spacing: 4px;
+}
