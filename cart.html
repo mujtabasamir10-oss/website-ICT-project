@@ -6,7 +6,55 @@
 <body>
     <div class="topbar">COMPLIMENTARY DELIVERY ON ORDERS ABOVE RS. 5,000</div>
 
+    <header>
+        <h1>M&amp;M</h1>
+        <p>STREETWEAR</p>
+    </header>
 
-  
-  </body>
+    <nav>
+        <a href="index.html">HOME / SHOP</a>
+        <a href="cart.html">MY CART (<span id="cart-count">0</span>)</a>
+    </nav>
+
+    <main class="cart-page">
+        <div class="section-title">
+            <p class="gold-text">YOUR SELECTED ITEMS</p>
+            <h2>SHOPPING CART</h2>
+        </div>
+
+        <div id="cart-items"></div>
+        <h3 id="total">TOTAL: Rs. 0</h3>
+
+        <div class="cart-buttons">
+            <a class="outline-button" href="index.html">CONTINUE SHOPPING</a>
+            <button onclick="clearCart()">CLEAR CART</button>
+        </div>
+
+        <section class="checkout-box">
+            <h2>PLACE YOUR ORDER</h2>
+            <p>Enter your details and confirm your order.</p>
+            <form id="order-form">
+                <label>Full Name</label>
+                <input type="text" id="customer-name" placeholder="Enter your name" required>
+
+                <label>Phone Number</label>
+                <input type="tel" id="phone" placeholder="03XX XXXXXXX" required>
+
+                <label>Delivery Address</label>
+                <textarea id="address" placeholder="Enter your complete address" required></textarea>
+
+                <button type="submit">CONFIRM ORDER</button>
+            </form>
+            <p id="order-message"></p>
+        </section>
+    </main>
+
+    <footer>
+        <h2>M&amp;M STREETWEAR</h2>
+        <p>Premium streetwear for everyday style.</p>
+        <p>© 2026 M&amp;M STREETWEAR</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
 </html>
