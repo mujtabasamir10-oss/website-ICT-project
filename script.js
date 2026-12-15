@@ -14,3 +14,35 @@ addButtons.forEach(function(button) {
         alert(name + " added to your cart!");
     });
 });
+function updateCartCount() {
+    var count = document.getElementById("cart-count");
+
+    if (count) {
+        count.innerHTML = cart.length;
+    }
+}
+
+
+function showCart() {
+    var cartArea = document.getElementById("cart-items");
+
+    if (cartArea) {
+        var total = 0;
+
+        if (cart.length === 0) {
+            cartArea.innerHTML = "<p>Your cart is empty. Go back and add some products.</p>";
+        } else {
+            cartArea.innerHTML = "";
+
+            cart.forEach(function(item) {
+                cartArea.innerHTML += '<div class="cart-row"><span>' +
+                    item.name + '</span><strong>Rs. ' + item.price +
+                    '</strong></div>';
+
+                total = total + item.price;
+            });
+        }
+
+        document.getElementById("total").innerHTML = "TOTAL: Rs. " + total;
+    }
+}
