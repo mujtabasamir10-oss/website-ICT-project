@@ -197,3 +197,82 @@ footer h2 {
     color: #d6b77a;
     letter-spacing: 4px;
 }
+footer p {
+    color: #aaa;
+    font-size: 11px;
+}
+
+.cart-page {
+    min-height: 450px;
+    text-align: center;
+}
+
+#cart-items {
+    max-width: 650px;
+    margin: auto;
+}
+
+.cart-row {
+    display: flex;
+    justify-content: space-between;
+    background: #202020;
+    border: 1px solid #333;
+    padding: 15px;
+    margin: 8px 0;
+    font-size: 13px;
+}
+
+#total {
+    color: #d6b77a;
+    margin: 25px;
+}
+
+.cart-buttons {
+    margin: 20px;
+}
+
+.outline-button {
+    display: inline-block;
+    color: #d6b77a;
+    border: 1px solid #c5a46d;
+    padding: 12px 17px;
+    text-decoration: none;
+    font-size: 11px;
+    margin: 8px;
+}
+
+.checkout-box {
+    max-width: 480px;
+    margin: 45px auto 10px;
+    padding: 25px;
+    text-align: left;
+    background: #1c1c1c;
+    border: 1px solid #39332a;
+}
+
+.checkout-box h2, #order-message {
+    text-align: center;
+    color: #d6b77a;
+}
+
+.checkout-box > p {
+    text-align: center;
+    color: #bbb;
+    font-size: 13px;
+}
+
+.checkout-box label {
+    display: block;
+    margin: 13px 0 6px;
+    color: #d6b77a;
+    font-size: 12px;
+}
+
+.checkout-box input, .checkout-box textarea {
+    width: 100%;
+    padding: 12px;
+    color: white;
+    background: #111;
+    border: 1px solid #555;
+    font-family: Arial;
+}
