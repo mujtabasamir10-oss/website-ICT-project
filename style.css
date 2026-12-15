@@ -276,3 +276,39 @@ footer p {
     border: 1px solid #555;
     font-family: Arial;
 }
+.checkout-box textarea {
+    height: 80px;
+}
+
+.checkout-box form button {
+    width: 100%;
+}
+
+@media (max-width: 650px) {
+    nav {
+        gap: 14px;
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        font-size: 10px;
+    }
+
+    .hero {
+        min-height: 330px;
+        padding: 30px 7%;
+    }
+
+    .hero h2 {
+        font-size: 40px;
+    }
+
+    .product {
+        width: 44%;
+    }
+
+    .product-image {
+        height: 170px;
+    }
+}
+
